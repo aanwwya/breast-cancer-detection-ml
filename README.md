@@ -79,7 +79,7 @@ accuracy is used here as a basic measure of model performance and should not be 
 
 through this project, i practiced:
 
-* working with a real-world dataset
+* working with a real world dataset
 * separating features and target variables
 * splitting data into training and testing sets
 * training a classification model
@@ -91,6 +91,6 @@ through this project, i practiced:
 
 this is a small educational machine learning project using a single dataset and a single classification algorithm.
 
-the evaluation is limited to accuracy, and the model has not been validated for real-world or clinical use.
+the evaluation is limited to accuracy, and the model has not been validated for real world or clinical use.
 
 
